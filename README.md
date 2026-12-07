@@ -14,6 +14,12 @@ change over time, radiomics, a confidence map and a web app.
 > **Decision-support research prototype only.** It is not a medical device, it does not diagnose anyone, and it has
 > not been validated for clinical use.
 
+## Project at a glance
+
+[![Project infographic: data, model, analysis, app and final test results](Reports/Infographic_A3.png)](Reports/Infographic_A3.pdf)
+
+Click the image for the full-size PDF ([`Reports/Infographic_A3.pdf`](Reports/Infographic_A3.pdf)).
+
 ## Status (7 Dec 2026, final)
 
 | Milestone | State |
