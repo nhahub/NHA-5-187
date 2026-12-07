@@ -60,7 +60,7 @@ condition and the tasks it depends on.
 | M2 – Segmentation model | 26 Sep – 9 Oct | Experiment tracking, metrics, 3D U-Net baseline, nnU-Net, slice viewer, registered model with [model card](../models/registry/seg-model/v1/model_card.md) | Done |
 | M3 – Quantitative analysis | 10 – 18 Oct | Volumes, change over time, radiomics, confidence maps, one [analysis pipeline](PIPELINE.md) | Done |
 | M4 – Application and deployment | 17 – 28 Oct | [Fast model](DEPLOY_MODEL.md), FastAPI backend, web interface, Docker, Azure, app test | Done |
-| M5 – Final validation and delivery | 15 – 31 Oct | Final test plan and run, final report, presentation and demo, reproducibility package | In progress: test plan locked and [final test](../results/M5-T02/README.md) done; report, presentation and package in progress |
+| M5 – Final validation and delivery | 15 – 31 Oct | Final test plan and run, final report, presentation and demo, reproducibility package | Done: test plan locked, [final test](../results/M5-T02/README.md) run once per group, [final report](../Reports/Final_Report_Brain_MRI.pdf), [presentation](../Reports/Brain_MRI_AI_Graduation_Presentation.pdf), [reproducibility package](REPRODUCE.md) |
 
 ### 1.4 Tasks
 
@@ -92,10 +92,10 @@ condition and the tasks it depends on.
 | M4-T06 | Milestone 4 review: test the full app | Hagar Aiman | 27 → 28 Oct | Done |
 | M5-T01 | Freeze the final test plan | Yasmin Mahmoud | 15 → 16 Oct | Done (locked 1 Dec) |
 | M5-T02 | Run the final tests | Maryam Ahmed | 21 → 28 Oct | Done (completed by Hagar Aiman and Mohamed Tagy) |
-| M5-T03 | Write the final report | Hagar Aiman | 29 → 30 Oct | In progress |
-| M5-T04 | Prepare the presentation and demo | Essam Mohamed | 29 → 30 Oct | In progress |
-| M5-T05 | Package the code so results can be repeated | Alaa Emad | 29 → 30 Oct | In progress |
-| M5-T06 | Milestone 5 review and submission | Mohamed Tagy | 31 → 31 Oct | In progress |
+| M5-T03 | Write the final report | Hagar Aiman | 29 → 30 Oct | Done |
+| M5-T04 | Prepare the presentation and demo | Essam Mohamed | 29 → 30 Oct | Done |
+| M5-T05 | Package the code so results can be repeated | Alaa Emad | 29 → 30 Oct | Done |
+| M5-T06 | Milestone 5 review and submission | Mohamed Tagy | 31 → 31 Oct | Done (submitted 7 Dec) |
 
 M4 and M5 ran past the planned dates; the final test ran from 1 to 3 Dec 2026.
 
