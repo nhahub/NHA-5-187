@@ -7,10 +7,14 @@ The system takes the four MRI types of a brain scan (T1, T1ce, T2, FLAIR), finds
 regions: **tumor core (TC)**, **whole tumor (WT)** and **enhancing tumor (ET)**. Later milestones add tumor volumes,
 change over time, radiomics, a confidence map and a web app.
 
+**Live app (Azure):** https://brainmri-app.niceriver-64d1f5e0.germanywestcentral.azurecontainerapps.io/ ·
+**Final report:** [`Reports/Final_Report_Brain_MRI.pdf`](Reports/Final_Report_Brain_MRI.pdf) ·
+**Presentation:** [`Reports/Brain_MRI_AI_Graduation_Presentation.pdf`](Reports/Brain_MRI_AI_Graduation_Presentation.pdf)
+
 > **Decision-support research prototype only.** It is not a medical device, it does not diagnose anyone, and it has
 > not been validated for clinical use.
 
-## Status (4 Dec 2026)
+## Status (7 Dec 2026, final)
 
 | Milestone | State |
 | --- | --- |
@@ -18,7 +22,7 @@ change over time, radiomics, a confidence map and a web app.
 | M2 – Segmentation model | Done: nnU-Net selected and registered with an approved [model card](models/registry/seg-model/v1/model_card.md) |
 | M3 – Analysis (volumes, change over time, radiomics, confidence map) | Done: volumes ([`results/M3-T01`](results/M3-T01/README.md)), change over time ([`results/M3-T02`](results/M3-T02/README.md)), radiomics ([`results/M3-T03`](results/M3-T03/README.md)), [confidence maps](docs/UNCERTAINTY.md), all in one [analysis pipeline](docs/PIPELINE.md) |
 | M4 – App and deployment | Done: seg-model v1 [packaged for fast prediction](docs/DEPLOY_MODEL.md) (2.1 s per scan on a T4; [`results/M4-T01`](results/M4-T01/README.md)), FastAPI backend (`api/`), web interface for one scan or several visits (`apps/web_interface_m4_t03.py`) and Docker (`docker-compose.yml`), deployed on Azure ([`deploy/azure.md`](deploy/azure.md)) and tested end to end, locally and on Azure ([`results/M4-T06`](results/M4-T06/README.md)) |
-| M5 – Final tests and delivery | In progress: test plan locked before any result ([`docs/TEST_PLAN.md`](docs/TEST_PLAN.md)); final test done on all five groups ([`results/M5-T02`](results/M5-T02/README.md)): locked BraTS test Dice WT 0.930, TC 0.907, ET 0.867, pass rule passed; final report and presentation in progress; reproducibility package ([`docs/REPRODUCE.md`](docs/REPRODUCE.md)) in review |
+| M5 – Final tests and delivery | Done: test plan locked before any result ([`docs/TEST_PLAN.md`](docs/TEST_PLAN.md)); final test on all five groups ([`results/M5-T02`](results/M5-T02/README.md)): locked BraTS test Dice WT 0.930, TC 0.907, ET 0.867, pass rule passed; [final report](Reports/Final_Report_Brain_MRI.pdf); [presentation](Reports/Brain_MRI_AI_Graduation_Presentation.pdf); reproducibility package ([`docs/REPRODUCE.md`](docs/REPRODUCE.md)) |
 
 Scores on the 188 BraTS 2021 validation patients (used to choose the model; the locked test results are in [`results/M5-T02`](results/M5-T02/README.md)):
 
